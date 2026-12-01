@@ -139,7 +139,14 @@ python pipeline.py --source rtsp://user:pass@192.168.1.10:554/stream
 
 | Argument | Meaning |
 |---|---|
-| `--source` | Video file path, webcam index, or stream URL |
+| `--source` | Video file path, webcam index, or stream URL (required) |
+| `--model` | Model weights (default `yolo26n-pose.pt`; falls back to `yolo11n-pose.pt` if loading fails) |
+| `--imgsz` | Inference size (default 640; try 480 for more speed) |
+| `--fps` | Frames analysed per second (default 8) |
+| `--save` | Optional path for an annotated MP4, e.g. `--save out.mp4` |
+| `--log-dir` | Folder for logs (default `results`) |
+
+For a webcam with no real door, press `m` during door setup to use a default vertical line in the middle of the frame (inside = right side).
 
 Press **q** in the video window to quit. If the stream ends or a network stream drops, the program stops (automatic reconnection is a possible extension).
 
@@ -362,7 +369,7 @@ Written to `results/` at the end of a run:
 | `frame_log.csv` | Per processed frame: time, motion, present, door count, entries, exits, unique entries, seated, standing/moving, unknown, quality, occupancy, warnings, sharpness, brightness |
 | `summary.json` | Totals, analysed FPS, wall time, door points, and all settings used |
 | `paths.jpg` | Foot paths of every track drawn over the first frame (hollow = start, filled = end) |
-| `annotated_output.mp4` | Annotated video (H.264) |
+| *your `--save` path* | Annotated video (only if `--save` is used) |
 
 No raw video is stored beyond the annotated output.
 
