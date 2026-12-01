@@ -1,0 +1,44 @@
+{
+  "video": "HD CCTV Camera video 3MP 4MP iProx CCTV HDCCTVCameras.net retail store.mp4 (1).mp4",
+  "entries": 0,
+  "exits": 0,
+  "unique_entries_estimate": 0,
+  "present_at_end": 5,
+  "processed_frames": 696,
+  "video_seconds": 110.82,
+  "analysed_fps": 6.28,
+  "wall_seconds": 111.1,
+  "stopped_early": false,
+  "door": [
+    [
+      602,
+      267
+    ],
+    [
+      617,
+      329
+    ]
+  ],
+  "inside": [
+    180,
+    101
+  ],
+  "settings": {
+    "MODEL": "yolo26n-pose.pt",
+    "IMGSZ": 640,
+    "TARGET_FPS": 8,
+    "REALTIME": true,
+    "MAX_WIDTH": 1280,
+    "PERSON_CONF": 0.35,
+    "MOTION_RATIO": 0.01,
+    "HIGH_MOTION": 0.15,
+    "BLUR_RATIO": 0.4,
+    "BLUR_THRESHOLD": null,
+    "DARK_LEVEL": 50,
+    "REID_THRESHOLD": 0.7,
+    "EMPTY_SECONDS": 10,
+    "LIGHT_LEVEL": 110,
+    "LIGHT_SECONDS": 30,
+    "BASELINE_SECONDS": 3
+  }
+}
