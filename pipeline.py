@@ -11,14 +11,10 @@ Door setup: click door end 1, door end 2, then a point INSIDE the room.
             Press m to use a default vertical line in the middle (handy for a webcam).
 """
 import os
-os.environ.setdefault("QT_QPA_PLATFORM", "xcb")
-
-import os
-os.environ.setdefault("QT_QPA_PLATFORM", "xcb")
+os.environ["QT_QPA_PLATFORM"] = "xcb"
 import argparse
 import csv
 import json
-import os
 import threading
 import time
 from collections import Counter, deque
