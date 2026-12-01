@@ -1,3 +1,11 @@
-.env
-.venv
-/.venv
+cat >> .gitignore <<'EOF'
+.venv/
+runs/
+results/
+clips/
+__pycache__/
+*.pt
+*.avi
+*.mp4
+*_openvino_model/
+EOF
